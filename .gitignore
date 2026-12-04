@@ -7,3 +7,6 @@ dist
 public/tiles/*.pmtiles
 playwright-report
 test-results
+
+# Private notes, never published.
+notes/private/
