@@ -1,2 +1,3 @@
 - 2026-12-04: Grilling session finished, plan agreed (notes/PLAN.md). Local repo set up on branch feat/v1, nothing pushed.
 - 2026-12-04: Scaffold (Vite 8, TS 7, vitest, Prettier, production CSP in csp.ts) and snapshot transform (Overpass to GeoJSON, classify, keep tags, simplify, round) with tests.
+- 2026-12-04: Built v1 locally: 5 layers, OSM snapshots (Overpass), map app, 73 unit tests + 11 Playwright tests passing with production CSP. Dropped minor_distribution substations and the empty light rail class. Basemap fetch not run (needs user).
