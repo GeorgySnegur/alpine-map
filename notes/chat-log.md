@@ -1,0 +1,2 @@
+- 2026-12-04: Grilling session finished, plan agreed (notes/PLAN.md). Local repo set up on branch feat/v1, nothing pushed.
+- 2026-12-04: Scaffold (Vite 8, TS 7, vitest, Prettier, production CSP in csp.ts) and snapshot transform (Overpass to GeoJSON, classify, keep tags, simplify, round) with tests.
