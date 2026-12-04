@@ -5,7 +5,8 @@ const PORT = 4791;
 
 export default defineConfig({
   testDir: 'e2e',
-  timeout: 60_000,
+  // WebGL runs in software (SwiftShader) here, so give the map time.
+  timeout: 90_000,
   expect: { timeout: 15_000 },
   fullyParallel: true,
   forbidOnly: !!process.env.CI,

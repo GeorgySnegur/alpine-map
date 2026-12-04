@@ -134,7 +134,7 @@ test('switches to German and remembers the choice', async ({
     page.getByRole('button', { name: 'DE', exact: true }),
   ).toHaveAttribute('aria-pressed', 'true');
 
-  await page.reload();
+  await page.reload({ waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
     'Alpine Infrastrukturkarte',
   );
