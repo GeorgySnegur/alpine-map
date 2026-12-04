@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-04",
+  "files": {
+    "regions": "data/regions-2026-12-04.geojson",
+    "power": "data/power-2026-12-04.geojson",
+    "roads": "data/roads-2026-12-04.geojson",
+    "rail": "data/rail-2026-12-04.geojson",
+    "lifts": "data/lifts-2026-12-04.geojson"
+  }
+}

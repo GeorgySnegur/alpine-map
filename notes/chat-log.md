@@ -1,0 +1,5 @@
+- 2026-12-04: Grilling session finished, plan agreed (notes/PLAN.md). Local repo set up on branch feat/v1, nothing pushed.
+- 2026-12-04: Scaffold (Vite 8, TS 7, vitest, Prettier, production CSP in csp.ts) and snapshot transform (Overpass to GeoJSON, classify, keep tags, simplify, round) with tests.
+- 2026-12-04: Built v1 locally: 5 layers, OSM snapshots (Overpass), map app, 73 unit tests + 11 Playwright tests passing with production CSP. Dropped minor_distribution substations and the empty light rail class. Basemap fetch not run (needs user).
+- 2026-12-04: User ran fetch-basemap (142.5 MB extract, z14). Glyphs/sprites committed (14 MB). All 11 e2e tests pass with the real basemap.
+- 2026-12-04: Rewrote all commits to author GeorgySnegur, removed Co-Authored-By trailers (before first push). Repo-local git identity set.
